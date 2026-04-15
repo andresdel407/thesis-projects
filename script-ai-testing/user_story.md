@@ -1,0 +1,1 @@
+As a consumer of the API, I want to retrieve a pet by ID so that I can see its details reliably.

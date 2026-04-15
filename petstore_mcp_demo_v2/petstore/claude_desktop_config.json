@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "petstore": {
+      "command": "docker",
+      "args": [
+        "compose",
+        "-f",
+        "/RUTA/ABSOLUTA/petstore/docker-compose.yml",
+        "run",
+        "--rm",
+        "-i",
+        "mcp"
+      ]
+    }
+  }
+}
